@@ -4,10 +4,10 @@ go 1.27.3
 
 require (
 	github.com/cenkalti/backoff/v4 v4.2.1
-	github.com/dolthub/dolt/go v0.40.5-0.20261202002828-b78236fb3132
+	github.com/dolthub/dolt/go v0.40.5-0.20261211224750-8cb8e5ac2454
 	github.com/dolthub/eventsapi_schema v0.0.0-20261119125135-6b30707d614f
-	github.com/dolthub/go-mysql-server v0.20.1-0.20261201232317-e87baa9b8bd6
-	github.com/dolthub/vitess v0.0.0-20261201205907-4b5932442d40
+	github.com/dolthub/go-mysql-server v0.20.1-0.20261211213822-c9878141ff36
+	github.com/dolthub/vitess v0.0.0-20261211202940-f829b3e221cc
 	github.com/go-sql-driver/mysql v1.9.3
 	github.com/stretchr/testify v1.12.1
 	gorm.io/driver/mysql v1.5.6
@@ -33,7 +33,6 @@ require (
 	github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric v0.53.0 // indirect
 	github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping v0.53.0 // indirect
 	github.com/HdrHistogram/hdrhistogram-go v1.1.2 // indirect
-	github.com/abiosoft/readline v0.0.0-20180607040430-155bce2042db // indirect
 	github.com/aliyun/aliyun-oss-go-sdk v3.0.2+incompatible // indirect
 	github.com/andreyvit/diff v0.0.0-20170406064948-c7f18ee00883 // indirect
 	github.com/apache/arrow/go/arrow v0.0.0-20211112161151-bc219186db40 // indirect
@@ -67,10 +66,11 @@ require (
 	github.com/dolthub/aws-sdk-go-ini-parser v0.0.0-20250305001723-2821c37f6c12 // indirect
 	github.com/dolthub/file-locks v0.1.2 // indirect
 	github.com/dolthub/flatbuffers/v23 v23.3.3-dh.2 // indirect
-	github.com/dolthub/go-icu-regex v0.0.0-20260610153742-72563bc7ca83 // indirect
+	github.com/dolthub/go-icu-regex v0.0.0-20261211175504-15faede7ff38 // indirect
 	github.com/dolthub/gozstd v0.0.0-20240423170813-23a2903bca63 // indirect
-	github.com/dolthub/ishell v0.0.0-20260414231531-5f031e3e9037 // indirect
+	github.com/dolthub/ishell v0.0.0-20261208214942-d94729eb6af0 // indirect
 	github.com/dolthub/jsonpath v0.0.2-0.20261106005357-131d88a5ca62 // indirect
+	github.com/dolthub/readline v0.0.0-20261202004059-b917598eddea // indirect
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/edsrzf/mmap-go v1.2.0 // indirect
 	github.com/envoyproxy/go-control-plane/envoy v1.37.0 // indirect
