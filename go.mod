@@ -4,9 +4,9 @@ go 1.27.3
 
 require (
 	github.com/cenkalti/backoff/v4 v4.2.1
-	github.com/dolthub/dolt/go v0.40.5-0.20261222174811-b02ccd01f31b
+	github.com/dolthub/dolt/go v0.40.5-0.20261223005025-58d1b67f1c92
 	github.com/dolthub/eventsapi_schema v0.0.0-20261119125135-6b30707d614f
-	github.com/dolthub/go-mysql-server v0.22.0
+	github.com/dolthub/go-mysql-server v0.22.1-0.20261222220623-4c1dd0b18f06
 	github.com/dolthub/vitess v0.0.0-20261217000049-fab100f61921
 	github.com/go-sql-driver/mysql v1.9.3
 	github.com/stretchr/testify v1.12.1
