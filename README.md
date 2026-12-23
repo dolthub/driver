@@ -93,6 +93,16 @@ Retries are bounded by the context passed to `Connect` (typically via `db.PingCo
 
 `file:///path/to/dbs?commitname=Your%20Name&commitemail=your@email.com&database=databasename`
 
+### Usage Metrics
+
+The driver sends a usage event at most once every 24 hours. To disable it, set `metrics.disabled` in your Dolt config:
+
+```
+dolt config --global --add metrics.disabled true
+```
+
+or set the `DOLT_METRICS_DISABLED` environment variable, to any value, in the process that uses the driver.
+
 ### Multi-Statement Support
 
 If you pass the `multistatements=true` parameter in the DSN, you can execute multiple statements in one query. The returned 

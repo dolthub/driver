@@ -21,6 +21,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"strconv"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -334,6 +335,10 @@ func emitUsageEvent(ctx context.Context, mrEnv *env.MultiRepoEnv) {
 		return
 	}
 
+	if metricsDisabledByConfig(dEnv.GetConfig()) {
+		return
+	}
+
 	dir, err := dEnv.TempTableFilesDir()
 	if err != nil {
 		return
@@ -360,6 +365,12 @@ func emitUsageEvent(ctx context.Context, mrEnv *env.MultiRepoEnv) {
 	_ = os.Chtimes(mtimeFile, time.Now(), time.Now())
 }
 
+// metricsDisabledByConfig treats an unparseable value as disabled, as the dolt CLI does.
+func metricsDisabledByConfig(cfg config.ReadableConfig) bool {
+	disabled, err := strconv.ParseBool(cfg.GetStringOrDefault(config.MetricsDisabled, "false"))
+	return err != nil || disabled
+}
+
 const metricsInterval = time.Hour * 24
 
 // tooSoonToEmitMetrics checks if it's been less than 24 hours since the last metrics event was emitted, by checking
@@ -371,6 +382,7 @@ func tooSoonToEmitMetrics(dir string) (string, bool) {
 	if err != nil {
 		return "", true
 	}
+	defer f.Close()
 
 	info, err := f.Stat()
 	if err != nil {
