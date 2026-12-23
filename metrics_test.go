@@ -113,6 +113,12 @@ func usageEventDialsMetricsHost(t *testing.T, globalConfig, localConfig map[stri
 	metricsSent.Store(false)
 	defer metricsDisabled.Store(true)
 	emitUsageEvent(ctx, mrEnv)
+
+	openFiles, supported, err := openFilesUnderDir(tempTableFilesDir)
+	require.NoError(t, err)
+	if supported {
+		require.Empty(t, openFiles)
+	}
 	return dialed.Load()
 }
 

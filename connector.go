@@ -382,6 +382,7 @@ func tooSoonToEmitMetrics(dir string) (string, bool) {
 	if err != nil {
 		return "", true
 	}
+	defer f.Close()
 
 	info, err := f.Stat()
 	if err != nil {
