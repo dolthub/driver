@@ -4,10 +4,10 @@ go 1.27.3
 
 require (
 	github.com/cenkalti/backoff/v4 v4.2.1
-	github.com/dolthub/dolt/go v0.40.5-0.20261223005025-58d1b67f1c92
+	github.com/dolthub/dolt/go v0.40.5-0.20261224014824-2ed0f350835d
 	github.com/dolthub/eventsapi_schema v0.0.0-20261119125135-6b30707d614f
-	github.com/dolthub/go-mysql-server v0.22.1-0.20261222220623-4c1dd0b18f06
-	github.com/dolthub/vitess v0.0.0-20261217000049-fab100f61921
+	github.com/dolthub/go-mysql-server v0.22.1-0.20261224003308-a2d636972e13
+	github.com/dolthub/vitess v0.0.0-20261223203332-e08c2a30f47d
 	github.com/go-sql-driver/mysql v1.9.3
 	github.com/stretchr/testify v1.12.1
 	gorm.io/driver/mysql v1.5.6
@@ -68,7 +68,7 @@ require (
 	github.com/dolthub/flatbuffers/v23 v23.3.3-dh.2 // indirect
 	github.com/dolthub/go-icu-regex v0.0.0-20261215145740-ba906af35fe7 // indirect
 	github.com/dolthub/gozstd v0.0.0-20240423170813-23a2903bca63 // indirect
-	github.com/dolthub/ishell v0.0.0-20261208214942-d94729eb6af0 // indirect
+	github.com/dolthub/ishell v0.0.0-20261223212053-d759702cd4da // indirect
 	github.com/dolthub/jsonpath v0.0.2-0.20261106005357-131d88a5ca62 // indirect
 	github.com/dolthub/readline v0.0.0-20261202004059-b917598eddea // indirect
 	github.com/dustin/go-humanize v1.0.1 // indirect
