@@ -129,7 +129,9 @@ func (c *Connector) Connect(ctx context.Context) (driver.Conn, error) {
 		return nil, err
 	}
 
-	gmsCtx, err := newLocalContext(se, ctx)
+	// Connector.Connect's ctx is for dialing only and should not govern the
+	// lifetime of the returned connection or its transactions.
+	gmsCtx, err := newLocalContext(se, context.WithoutCancel(ctx))
 	if err != nil {
 		return nil, err
 	}
